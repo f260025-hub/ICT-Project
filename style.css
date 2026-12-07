@@ -1,0 +1,188 @@
+/* ===== Basic setup ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fdf6ec;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===== Header and navigation ===== */
+header {
+  background: #6b4226;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  color: #fff;
+  font-size: 26px;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  font-weight: bold;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #f3e0c7;
+}
+
+/* ===== Hero (top banner) ===== */
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg, #f3e0c7, #e8c9a0);
+}
+
+.hero h2 {
+  font-size: 42px;
+  color: #6b4226;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #6b4226;
+  color: #fff;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #4a2c17;
+}
+
+/* ===== Main content area ===== */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+h2.title {
+  text-align: center;
+  color: #6b4226;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* ===== Cards (Services page) ===== */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 240px;
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  text-align: center;
+  border-top: 5px solid #6b4226;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card .icon {
+  font-size: 45px;
+}
+
+.card h3 {
+  margin: 12px 0;
+  color: #6b4226;
+}
+
+/* ===== Contact info box ===== */
+.contact-info {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+/* ===== Contact form ===== */
+form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #6b4226;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #6b4226;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #4a2c17;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #6b4226;
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+}
